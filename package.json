@@ -2,13 +2,13 @@
   "name": "api-estoque",
   "version": "1.0.0",
   "description": "",
-  "main": "server.js",
+  "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "nodemon src/server.js"
   },
   "keywords": [],
-  "author": "Willer Barros",
+  "author": "",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
